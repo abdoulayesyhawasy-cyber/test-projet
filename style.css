@@ -1,0 +1,136 @@
+
+.container{
+    display: flex;
+    background: #3f2efc;
+    justify-content: space-between;
+    text-align: center;
+    color: #fff;
+    padding: 5px 10%;
+    position: sticky;
+    top: 0;
+    /* width: 100%; */
+    
+
+}
+.item a{
+    text-decoration: none;
+    color: #fff;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    
+}
+.container1{
+    text-align: center;
+    padding: 80px 50px;
+    background: linear-gradient(100deg,#534bed 20%,rgb(119, 6, 194));
+    color: white;
+    /* width: 100%; */
+}
+.valeur{
+    background: #fff;
+    color: #3f2efc;
+    padding: 10px 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.text1{
+    color: #3f2efc;
+    text-align: center;
+    padding: 40px 20px;
+}
+.text4{
+    color: #3f2efc;
+    text-align: center;
+    padding: 40px 20px;
+}
+.text2{
+    color: purple;
+}
+.container2{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 5px; 
+}
+.valeur1{
+    box-shadow: 0 4px 15px ;
+    transition: 0.5s;
+    padding: 20px;
+    border-radius: 10px;
+}
+.valeur1:hover{
+    transform: translateY(-10px);
+ }
+.container3{
+    text-align: center;
+    padding: 50px;
+    margin: -20px;
+}
+.text3{
+    color: #0c0598;
+}
+.hero{
+    text-align: center;
+    color: #fff;
+    background: rgb(40, 36, 36);
+    padding: 10px 10px;
+    margin: 10px 12px;
+    font-size: 12px;
+}
+/*Mobile (jusqu'a 600px)*/
+
+@media (max-width:450px) {
+    /*Styles pour mobile */
+    .text{
+        display: grid;
+        justify-content: center;
+    }
+    .valeur1{
+        display: grid;
+        grid-template-columns: repeat(1 fr);
+    }
+    .container{
+        width: 115.5%;
+    }
+    .container1{
+        width: 100%;
+    }
+    .container2{
+        display: flex;
+        justify-content: center;
+        margin-left: 30%;
+    }
+    .container4{
+        width: 130%;
+    }
+    
+    
+    .text1{
+        margin-left: 30%;
+    }
+    header{
+        width: 70%;
+    }
+} 
+/* Tablette (601px a 1024px) */
+
+@media(min-width:601px) and (max-widht:1024px) {
+    /*Styles pour tablette */
+    .valeur1{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/* Destop (> 1025px) */
+@media (min-widht: 1025px) {
+    /*Styles pour desktop */
+}
+@media(min-widht:1440px) {
+    /*Styles specifiques aux grands ecrans*/
+}
